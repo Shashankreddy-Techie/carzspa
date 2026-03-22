@@ -1,4 +1,5 @@
-import { Home, Profile, Services, Video, Contact, Gallery, Team } from "@/pages";
+import { Home, Profile, Services, Video, Contact, Gallery, Team, Portfolio } from "@/pages";
+
 import Api from "./pages/Api";
 
 export const routes = [
@@ -32,6 +33,12 @@ export const routes = [
     path: "/team",
     element: <Team />,
   },
+  {
+    name: "Portfolio",
+    path: "/portfolio",
+    element: <Portfolio />,
+  },
+
   {
     name: "Contact Us",
     path: "/contact",
